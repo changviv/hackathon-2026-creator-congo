@@ -1,0 +1,5 @@
+{
+  "name": "Copy of RetroSnake AI Engine",
+  "description": "An 8-bit styled Snake game engine with AI-generated custom levels and retro boss-style taunts using Gemini.",
+  "requestFramePermissions": []
+}
